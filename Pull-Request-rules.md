@@ -1,18 +1,18 @@
 # **Types of Pull Request**
 
-  - _Pull requests will only be approved upon development of test cases related to the feature, I recommend using Test Driven Development methodology to ensure cohesion and quality in the development cycle._
+  - _Pull requests só serão aprovados mediante o desenvolvimento de casos de teste relacionados ao recurso. Recomendo o uso da metodologia Test Driven Development para garantir coesão e qualidade no ciclo de desenvolvimento._
 
 ## **1. 🐞 fix**
 
-Fixes a system issue.
+Corrige um problema do sistema.
 
 ## **2. ✨ feat**
 
-Adds new functionality to the system.
+Adiciona uma nova funcionalidade ao sistema.
 
 ## **3. ⚡ perf**
 
-Change to optimize system performance.
+Mudança para otimizar a performance do sistema.
 
 ---
 
@@ -20,75 +20,97 @@ Change to optimize system performance.
 
 ### **4. 📦 build**
 
-Changes that affect the system build process, such as adding libraries and dependencies, version changes, etc.
+Mudanças que afetam o processo de construção do sistema, como adicionar bibliotecas e dependências, mudanças de versão, etc.
 
-*Example:* add/remove/update npm; changes in NUGET;
+Exemplo: adicionar/remover/atualizar npm; mudanças em NUGET;
 
 ### **5. 💚 chore**
 
-Code quality of life changes. It does not affect the system itself, but the quality of development. This can happen via the addition of linter, prettier, automation tools, etc.
+Mudanças para melhorar a qualidade de vida do código. Não afeta o sistema em si, mas a qualidade do desenvolvimento. Isso pode ocorrer por meio da adição de linter, prettier, ferramentas de automação, etc.
 
-*Example:* Change in lint rules; add prettier; add more file extensions to .gitignore; add swagger; add storybook; etc
+Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivo ao .gitignore; adicionar swagger; adicionar storybook; etc.
 
 ### **6. ♾️ ci**
+Segue a tradução:
+Tipos de Pull Request
 
-Changes related to the Continuos Integration (CI) flow.
+    Pull requests só serão aprovados mediante o desenvolvimento de casos de teste relacionados ao recurso. Recomendo o uso da metodologia Test Driven Development para garantir coesão e qualidade no ciclo de desenvolvimento.
 
-*Example:* Circle, Travis, BrowserStack, etc.
+1. 🐞 correção
+
+Corrige um problema do sistema.
+2. ✨ recurso
+
+Adiciona uma nova funcionalidade ao sistema.
+3. ⚡ performance
+
+Mudança para otimizar a performance do sistema.
+🔖 Outros Tipos Suportados
+4. 📦 construção
+
+Mudanças que afetam o processo de construção do sistema, como adicionar bibliotecas e dependências, mudanças de versão, etc.
+
+Exemplo: adicionar/remover/atualizar npm; mudanças em NUGET;
+5. 💚 tarefa
+
+Mudanças para melhorar a qualidade de vida do código. Não afeta o sistema em si, mas a qualidade do desenvolvimento. Isso pode ocorrer por meio da adição de linter, prettier, ferramentas de automação, etc.
+
+Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivo ao .gitignore; adicionar swagger; adicionar storybook; etc.
+6. ♾️ ci
+
+Mudanças relacionadas ao fluxo de Integração Contínua (CI).
+
+Exemplo: Circle, Travis, BrowserStack, etc.
 
 ### **7. 📚 docs**
 
-Adds documentation to the code base.
+Adiciona documentação à base de código.
 
-Example: Documentation of a function; inner source documentation; changes to the project's README;
+Exemplo: Documentação de uma função; documentação interna; mudanças no README do projeto;
 
 ### **8. ♻ refactor**
 
-Maintenance of the code base that does not change the behavior of the system.
+Manutenção da base de código que não altera o comportamento do sistema.
 
-*Example*: Rewriting part of the code to improve readability; apply a code review;
+Exemplo: Reescrever parte do código para melhorar a legibilidade; aplicar uma revisão de código;
 
 ### **9. ↩ revert**
 
-Reverts a system change.
+Reverte uma mudança no sistema.
 
-*Example*: Cherry-pick reverting system to a previous version
+Exemplo: Cherry-pick revertendo o sistema para uma versão anterior.
 
 ### **10. 🎨style**
+Mudanças de ESTILO DE CÓDIGO que não geram nenhuma alteração no sistema (como adicionar ou deletar espaços e linhas em branco, quebras de linha). São aplicadas geralmente por regras de LINTER ou Prettier de forma automática, ou mudança no padrão de nomenclatura da equipe, etc.
 
-CODE STYLE changes that do not generate any system changes (such as adding or deleting spaces and blank lines, line breaks). They are applied in general by rules of LINTER or Prettier code automatically, or change in the naming pattern of the team, etc.
-
-*Example*: Change the style-guide; change lint convention and apply in code; fix indentations; remove white spaces; remove comments;
+Exemplo: Mudar o guia de estilo; mudar convenção de lint e aplicar no código; corrigir indentações; remover espaços em branco; remover comentários;
 
 ### **11. 🎯 test**
 
-Changing test codes.
+Mudança nos códigos de teste.
 
-*Example*: Creation of unit and integration tests;
+Exemplo: Criação de testes unitários e de integração;
 
 ### **12. 🚧 WIP**
 
-Code in progress. should be avoided when possible.
+Código em andamento. Deve ser evitado quando possível.
 
 ### **13. 🌐 Intl**
 
-Internationalization and localization changes, such as adding support for a new language, or changes to existing dictionaries.
+Mudanças de internacionalização e localização, como adicionar suporte para um novo idioma, ou mudanças em dicionários existentes.
 
-*Example*: Change in localization records of a language; creation of a new translation dictionary; deletion of no longer used records;
-
+Exemplo: Mudança nos registros de localização de um idioma; criação de um novo dicionário de tradução; exclusão de registros não mais utilizados;
 - -
 
 ## **❗ BREAKING CHANGE**
 
-Breaking Chances are versioning related changes. Unlike types, a BREAKING CHANGE is a modifier added to the pull request's type. It must be used whenever a change generates incompatibility with a previous version, whatever its origin.
+Mudanças que quebram são mudanças relacionadas à versionamento. Diferentemente dos tipos, uma MUDANÇA QUEBRA é um modificador adicionado ao tipo do pull request. Deve ser usado sempre que uma mudança gera incompatibilidade com uma versão anterior, independentemente de sua origem.
 
-As a modifier, it can appear in both the header and the footer. It should appear in both as:
+Como modificador, pode aparecer tanto no cabeçalho quanto no rodapé. Deve aparecer em ambos como:
 
-- Emoji `❗` before the default emoji of the type;
-- exclamation point after the type/scope pair;
-- Footer explaining the incompatibility, following the pattern: `❗ BREAKING CHANGES: <description>`
-
-*Example:*
+    Emoji ❗ antes do emoji padrão do tipo;
+    ponto de exclamação após o par tipo/escopo;
+    Rodapé explicando a incompatibilidade, seguindo o padrão: ❗ MUDANÇAS QUEBRANTES: <descrição>
 
 ```
 ❗✨feat(api/user)!: Changes User GET endpoint return contract
