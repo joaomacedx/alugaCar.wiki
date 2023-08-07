@@ -10,11 +10,6 @@ This branch should be the basis for uploading the PRs made in Homolog
 
 This branch should be the basis for Hotfix only, but which should be propagated to Develop afterwards
 
-## **Branch Homolog/QA**
-
-Everything on that branch must represent all the homologation environments
-
-This branch should be the basis for uploading the PRs made in Develop
 
 ## **Branch Develop**
 
