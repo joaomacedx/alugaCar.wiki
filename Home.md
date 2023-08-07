@@ -15,7 +15,7 @@ O **AlugaCar** é uma aplicação sofisticada projetada para simplificar o proce
 - tsyringe
 - Docker
 - Docker-Compose
-<br>
+<hr>
 -  Optei por tecnologias poderosas para implementar o projeto AlugaCar, visando eficiência e escalabilidade. O projeto está sendo desenvolvido principalmente em TypeScript, uma linguagem que combina tipagem estática e funcionalidades modernas.
 -  O framework Node.js em conjunto com Express oferece uma base sólida para o desenvolvimento de APIs robustas e de alto desempenho.
 -  O banco de dados PostgreSQL foi escolhido devido à sua confiabilidade e capacidade de lidar com grandes volumes de dados de forma eficaz.
