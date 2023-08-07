@@ -10,7 +10,6 @@ The other branches are where developers are working to update or implement featu
 `<prefix>/<activity>/<id issue or PR>_description`
 
 - **prefix**
-     - analysis - when you are performing some analysis, or report
      - feature - when a new feature will be implemented
      - bug - when fixing a bug in the production environment
      - doc - when related to writing or updating a Documentation
