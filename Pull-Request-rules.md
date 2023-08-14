@@ -73,7 +73,6 @@ Código em andamento. Deve ser evitado quando possível.
 Mudanças de internacionalização e localização, como adicionar suporte para um novo idioma, ou mudanças em dicionários existentes.
 
 Exemplo: Mudança nos registros de localização de um idioma; criação de um novo dicionário de tradução; exclusão de registros não mais utilizados;
-- -
 
 ## **❗ BREAKING CHANGE**
 
