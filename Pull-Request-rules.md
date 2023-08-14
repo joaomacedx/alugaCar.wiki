@@ -31,33 +31,6 @@ Mudanças para melhorar a qualidade de vida do código. Não afeta o sistema em 
 Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivo ao .gitignore; adicionar swagger; adicionar storybook; etc.
 
 ### **6. ♾️ ci**
-Segue a tradução:
-Tipos de Pull Request
-
-    Pull requests só serão aprovados mediante o desenvolvimento de casos de teste relacionados ao recurso. Recomendo o uso da metodologia Test Driven Development para garantir coesão e qualidade no ciclo de desenvolvimento.
-
-1. 🐞 correção
-
-Corrige um problema do sistema.
-2. ✨ recurso
-
-Adiciona uma nova funcionalidade ao sistema.
-3. ⚡ performance
-
-Mudança para otimizar a performance do sistema.
-🔖 Outros Tipos Suportados
-4. 📦 construção
-
-Mudanças que afetam o processo de construção do sistema, como adicionar bibliotecas e dependências, mudanças de versão, etc.
-
-Exemplo: adicionar/remover/atualizar npm; mudanças em NUGET;
-5. 💚 tarefa
-
-Mudanças para melhorar a qualidade de vida do código. Não afeta o sistema em si, mas a qualidade do desenvolvimento. Isso pode ocorrer por meio da adição de linter, prettier, ferramentas de automação, etc.
-
-Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivo ao .gitignore; adicionar swagger; adicionar storybook; etc.
-6. ♾️ ci
-
 Mudanças relacionadas ao fluxo de Integração Contínua (CI).
 
 Exemplo: Circle, Travis, BrowserStack, etc.
