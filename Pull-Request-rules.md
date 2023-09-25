@@ -59,21 +59,3 @@ Código em progresso. deve ser evitado quando possível.
 13. 🌐 Intl
 Mudanças de internacionalização e localização, como adição de suporte para uma nova linguagem, ou mudanças nos dicionários já existentes.
 Exemplo: Mudança nos registros de localização de uma lingua; criação de um novo dicionário de tradução; exclusão de registros não mais utilizados;
-## **❗ BREAKING CHANGE**
-
-Mudanças que quebram são mudanças relacionadas à versionamento. Diferentemente dos tipos, uma MUDANÇA QUEBRA é um modificador adicionado ao tipo do pull request. Deve ser usado sempre que uma mudança gera incompatibilidade com uma versão anterior, independentemente de sua origem.
-
-Como modificador, pode aparecer tanto no cabeçalho quanto no rodapé. Deve aparecer em ambos como:
-
-    Emoji ❗ antes do emoji padrão do tipo;
-    ponto de exclamação após o par tipo/escopo;
-    Rodapé explicando a incompatibilidade, seguindo o padrão: ❗ MUDANÇAS QUEBRANTES: <descrição>
-
-```
-❗✨feat(api/user)!: Changes User GET endpoint return contract
-
-- Adds the fields: "email", "user_type"
-- Removes the field: "is_read_only"
-- Renames the "creation_timestamp" field to "creation_date" for standardization
-
-❗ BREAKING CHANGES: change in the contract can lead to breaking logic based on it.
