@@ -1,61 +1,59 @@
 # **Types of Pull Request**
 
-  - _Pull requests só serão aprovados mediante o desenvolvimento de casos de teste relacionados ao recurso. Recomendo o uso da metodologia Test Driven Development para garantir coesão e qualidade no ciclo de desenvolvimento._
+  - _Pull requests will only be approved upon development of test cases related to the resource. I recommend using the Test Driven Development methodology to ensure cohesion and quality in the development cycle._
 
 1. 🐞 fix
-Corrige um problema no sistema.
+Fixes a system problem.
 
 2. ✨ feat
-Adiciona uma nova funcionalidade no sistema.
+Adds new functionality to the system.
 
 3. ⚡ perf
-Mudança visando otimizar a performance do sistema.
+Change aimed at optimizing system performance.
 
 4. 🚀release
-Mudança para a branch main e ambiente de produção.
+Moving to the main branch and production environment.
 
 5. 🚢release_candidate
-Mudança para a branch homolog e ambiente de homolog
-
+Switching to the homolog branch and homolog environment
 6. 🧪 non_prod_release
-Mudança para branch homolog e main (deve sempre ser feito para ambos) em algo que não mude código em produção, ex: Documentação, testes ou código de ensaios quando estes não serão futuramente encoporados em release_candidate ou release. NUNCA PODE CONTER ARQUIVOS QUE MODIFIQUEM O SISTEMA OU FIQUEM NA MESMA PÁGINA.
+Change to branch homolog and main (must always be done for both) in something that does not change code in production, e.g. Documentation, tests or rehearsal code when these will not be incorporated into release_candidate or release in the future. IT CAN NEVER CONTAIN FILES THAT MODIFY THE SYSTEM OR STAY ON THE SAME PAGE.
 
-🔖 Outros tipos suportados
+🔖 Other supported types
 4. 📦 build
-Mudanças que afetam o processo de build do sistema, como adição de bibliotecas e dependências, mudanças de versão, etc.
-Exemplo: adicionar/remover/atualizar npm; mudanças no NUGET;
+Changes that affect the system build process, such as adding libraries and dependencies, version changes, etc.
+Example: add/remove/update npm; changes to NUGET;
 
 5. 💚 chore
-Mudanças de qualidade de vida de código. Não afetam o sistema em si, mas a qualidade de desenvolvimento. Isso pode ocorrer via a adição de linter, prettier, ferramentas de automação, etc.
-Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivos ao .gitignore; adicionar swagger; adicionar storybook; etc
-
+Code quality of life changes. They do not affect the system itself, but the quality of development. This can occur via the addition of linter, prettier, automation tools, etc.
+Example: Change in lint rules; add prettier; add more file extensions to .gitignore; add swagger; add storybook; etc
 6. ♾️ ci
-Mudanças relacionada ao fluxo de Continuos Integration (CI).
-Exemplo: Circle, Travis, BrowserStack, etc.
+Changes related to the Continuous Integration (CI) flow.
+Example: Circle, Travis, BrowserStack, etc.
 
 7. 📚 docs
-Adiciona documentação à base de código.
-Exemplo: Documentação de uma função; documentação do inner source; mudanças no README do projeto;
+Adds documentation to the codebase.
+Example: Documentation of a function; inner source documentation; changes to the project README;
 
 8. ♻ refactor
-Manutenção na base de código que não gera mudança de comportamento do sistema.
-Exemplo: Reescrita de uma parte do código para melhorar a leitura; aplicar um code review;
+Maintenance of the code base that does not generate changes in the system's behavior.
+Example: Rewriting a part of the code to improve readability; apply a code review;
 
 9.   ↩ revert
-Reverte uma mudança no sistema.
-Exemplo: Cherry-pick revertendo o sistema para uma versão anterior
+Reverts a change to the system.
+Example: Cherry-pick rolling back the system to a previous version
 
 10. 🎨 style
-Mudanças de ESTILO DE CÓDIGO que não geram nenhuma mudança no sistema (como adicionar ou apagar espaços e linhas em branco, quebras de linha). São aplicados em geral por regras de LINTER ou Prettier de código automaticamente, ou mudança no padrão de nomenclatura do time, etc.
-Exemplo: Mudar o style-guide; mudar de convenção lint e aplicar no código; arrumar indentações; remover espaços em brancos; remover comentários;
+CODE STYLE changes that do not generate any changes to the system (such as adding or deleting spaces and blank lines, line breaks). They are generally applied by LINTER or code Prettier rules automatically, or changes in the team naming pattern, etc.
+Example: Change the style-guide; change the lint convention and apply it to the code; arrange indentations; remove whitespace; remove comments;
 
 11. 🎯 test
-Criação ou mudança de códigos de teste.
-Exemplo: Criação de testes unitários, de integração;
+Creating or changing test codes.
+Example: Creation of unit and integration tests;
 
 12. 🚧 WIP
-Código em progresso. deve ser evitado quando possível.
+Code in progress. should be avoided when possible.
 
 13. 🌐 Intl
-Mudanças de internacionalização e localização, como adição de suporte para uma nova linguagem, ou mudanças nos dicionários já existentes.
-Exemplo: Mudança nos registros de localização de uma lingua; criação de um novo dicionário de tradução; exclusão de registros não mais utilizados;
+Internationalization and localization changes, such as adding support for a new language, or changes to existing dictionaries.
+Example: Changing the localization records of a language; creation of a new translation dictionary; deletion of records no longer used;
