@@ -2,78 +2,63 @@
 
   - _Pull requests só serão aprovados mediante o desenvolvimento de casos de teste relacionados ao recurso. Recomendo o uso da metodologia Test Driven Development para garantir coesão e qualidade no ciclo de desenvolvimento._
 
-## **1. 🐞 fix**
+1. 🐞 fix
+Corrige um problema no sistema.
 
-Corrige um problema do sistema.
+2. ✨ feat
+Adiciona uma nova funcionalidade no sistema.
 
-## **2. ✨ feat**
+3. ⚡ perf
+Mudança visando otimizar a performance do sistema.
 
-Adiciona uma nova funcionalidade ao sistema.
+4. 🚀release
+Mudança para a branch main e ambiente de produção.
 
-## **3. ⚡ perf**
+5. 🚢release_candidate
+Mudança para a branch homolog e ambiente de homolog
 
-Mudança para otimizar a performance do sistema.
+6. 🧪 non_prod_release
+Mudança para branch homolog e main (deve sempre ser feito para ambos) em algo que não mude código em produção, ex: Documentação, testes ou código de ensaios quando estes não serão futuramente encoporados em release_candidate ou release. NUNCA PODE CONTER ARQUIVOS QUE MODIFIQUEM O SISTEMA OU FIQUEM NA MESMA PÁGINA.
 
----
+🔖 Outros tipos suportados
+4. 📦 build
+Mudanças que afetam o processo de build do sistema, como adição de bibliotecas e dependências, mudanças de versão, etc.
+Exemplo: adicionar/remover/atualizar npm; mudanças no NUGET;
 
-## **🔖 Other Supported Types**
+5. 💚 chore
+Mudanças de qualidade de vida de código. Não afetam o sistema em si, mas a qualidade de desenvolvimento. Isso pode ocorrer via a adição de linter, prettier, ferramentas de automação, etc.
+Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivos ao .gitignore; adicionar swagger; adicionar storybook; etc
 
-### **4. 📦 build**
-
-Mudanças que afetam o processo de construção do sistema, como adicionar bibliotecas e dependências, mudanças de versão, etc.
-
-Exemplo: adicionar/remover/atualizar npm; mudanças em NUGET;
-
-### **5. 💚 chore**
-
-Mudanças para melhorar a qualidade de vida do código. Não afeta o sistema em si, mas a qualidade do desenvolvimento. Isso pode ocorrer por meio da adição de linter, prettier, ferramentas de automação, etc.
-
-Exemplo: Mudança nas regras de lint; adicionar prettier; adicionar mais extensões de arquivo ao .gitignore; adicionar swagger; adicionar storybook; etc.
-
-### **6. ♾️ ci**
-Mudanças relacionadas ao fluxo de Integração Contínua (CI).
-
+6. ♾️ ci
+Mudanças relacionada ao fluxo de Continuos Integration (CI).
 Exemplo: Circle, Travis, BrowserStack, etc.
 
-### **7. 📚 docs**
-
+7. 📚 docs
 Adiciona documentação à base de código.
+Exemplo: Documentação de uma função; documentação do inner source; mudanças no README do projeto;
 
-Exemplo: Documentação de uma função; documentação interna; mudanças no README do projeto;
+8. ♻ refactor
+Manutenção na base de código que não gera mudança de comportamento do sistema.
+Exemplo: Reescrita de uma parte do código para melhorar a leitura; aplicar um code review;
 
-### **8. ♻ refactor**
-
-Manutenção da base de código que não altera o comportamento do sistema.
-
-Exemplo: Reescrever parte do código para melhorar a legibilidade; aplicar uma revisão de código;
-
-### **9. ↩ revert**
-
+9.   ↩ revert
 Reverte uma mudança no sistema.
+Exemplo: Cherry-pick revertendo o sistema para uma versão anterior
 
-Exemplo: Cherry-pick revertendo o sistema para uma versão anterior.
+10. 🎨 style
+Mudanças de ESTILO DE CÓDIGO que não geram nenhuma mudança no sistema (como adicionar ou apagar espaços e linhas em branco, quebras de linha). São aplicados em geral por regras de LINTER ou Prettier de código automaticamente, ou mudança no padrão de nomenclatura do time, etc.
+Exemplo: Mudar o style-guide; mudar de convenção lint e aplicar no código; arrumar indentações; remover espaços em brancos; remover comentários;
 
-### **10. 🎨style**
-Mudanças de ESTILO DE CÓDIGO que não geram nenhuma alteração no sistema (como adicionar ou deletar espaços e linhas em branco, quebras de linha). São aplicadas geralmente por regras de LINTER ou Prettier de forma automática, ou mudança no padrão de nomenclatura da equipe, etc.
+11. 🎯 test
+Criação ou mudança de códigos de teste.
+Exemplo: Criação de testes unitários, de integração;
 
-Exemplo: Mudar o guia de estilo; mudar convenção de lint e aplicar no código; corrigir indentações; remover espaços em branco; remover comentários;
+12. 🚧 WIP
+Código em progresso. deve ser evitado quando possível.
 
-### **11. 🎯 test**
-
-Mudança nos códigos de teste.
-
-Exemplo: Criação de testes unitários e de integração;
-
-### **12. 🚧 WIP**
-
-Código em andamento. Deve ser evitado quando possível.
-
-### **13. 🌐 Intl**
-
-Mudanças de internacionalização e localização, como adicionar suporte para um novo idioma, ou mudanças em dicionários existentes.
-
-Exemplo: Mudança nos registros de localização de um idioma; criação de um novo dicionário de tradução; exclusão de registros não mais utilizados;
-
+13. 🌐 Intl
+Mudanças de internacionalização e localização, como adição de suporte para uma nova linguagem, ou mudanças nos dicionários já existentes.
+Exemplo: Mudança nos registros de localização de uma lingua; criação de um novo dicionário de tradução; exclusão de registros não mais utilizados;
 ## **❗ BREAKING CHANGE**
 
 Mudanças que quebram são mudanças relacionadas à versionamento. Diferentemente dos tipos, uma MUDANÇA QUEBRA é um modificador adicionado ao tipo do pull request. Deve ser usado sempre que uma mudança gera incompatibilidade com uma versão anterior, independentemente de sua origem.
